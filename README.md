@@ -1,8 +1,9 @@
 # zomato_ui
 
-A new Flutter project.
+A new Flutter project
 
-## Getting Started
+its a simple log in page app which is build in flutter in this application we are using some container images textfield 
+icons and many more flutter widgets 
 
 This project is a starting point for a Flutter application.
 
